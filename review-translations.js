@@ -87,3 +87,9 @@ Object.assign(window.reviewTranslations,{
   "Spanish dance costume — portrait": "Retrato com figurino de dança espanhola",
   "Spanish dance — ballet performance": "Dança espanhola — apresentação de ballet"
 });
+
+// Resume credit update — 2026-12-10
+Object.assign(window.reviewTranslations, {
+  "Ciganos choreography | Ballet Ensemble": "Coreografia dos ciganos | Corpo de baile",
+  "2026 · Ongoing · Online": "2026 · Em andamento · Online"
+});
