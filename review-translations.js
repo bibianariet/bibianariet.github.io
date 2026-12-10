@@ -93,3 +93,12 @@ Object.assign(window.reviewTranslations, {
   "Gypsy Dance | Ensemble": "Dança dos Ciganos | Corpo de baile",
   "2026 · Ongoing · Online": "2026 · Em andamento · Online"
 });
+
+Object.assign(window.reviewTranslations, {
+  "Bibiana Riet — Tekoare headshot in black": "Bibiana Riet — Retrato profissional da Tekoare com blusa preta",
+  "Bibiana Riet — Tekoare profile portrait": "Bibiana Riet — Retrato de perfil da Tekoare",
+  "Bibiana Riet — Tekoare warm headshot": "Bibiana Riet — Retrato profissional da Tekoare — expressão acolhedora",
+  "Bibiana Riet — Tekoare soft headshot": "Bibiana Riet — Retrato profissional da Tekoare — expressão suave",
+  "Bibiana Riet — Tekoare dramatic headshot": "Bibiana Riet — Retrato profissional da Tekoare — expressão dramática",
+  "Bibiana Riet — Tekoare seated portrait": "Bibiana Riet — Retrato sentado da Tekoare"
+});
