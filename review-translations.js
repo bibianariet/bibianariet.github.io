@@ -90,6 +90,6 @@ Object.assign(window.reviewTranslations,{
 
 // Resume credit update — 2026-12-10
 Object.assign(window.reviewTranslations, {
-  "Ciganos choreography | Ballet Ensemble": "Coreografia dos ciganos | Corpo de baile",
+  "Gypsy Dance | Ensemble": "Dança dos Ciganos | Corpo de baile",
   "2026 · Ongoing · Online": "2026 · Em andamento · Online"
 });
