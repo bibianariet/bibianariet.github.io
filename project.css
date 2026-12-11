@@ -14,3 +14,58 @@
 .project-page .project-back{min-height:0;padding:7px 11px;background:transparent;font-size:12px;letter-spacing:0;transition:none}
 .project-page .project-back:hover,.project-page .project-back:focus-visible{background:transparent;color:#1a1a1a}
 .project-page .project-back:active{background:#494d30;color:#faf8f3}
+
+
+body.home-page.project-page{background:#f2eadf;color:#1a1a1a}
+body.home-page.project-page header{background:#f2eadf;height:76px;padding:0 5%;gap:20px;border-bottom:1px solid #494d3030}
+body.home-page.project-page header .name{font-size:24px}
+body.home-page.project-page nav{font:500 12px Montserrat,Arial,sans-serif;gap:12px}
+body.home-page.project-page nav a{padding:8px}
+body.home-page.project-page .languages{margin-left:12px;font:12px Montserrat,Arial,sans-serif}
+body.project-page #main{background:#f2eadf}
+body.project-page #main .project-wrap{width:min(1220px,88%);margin:auto}
+body.project-page #main .project-opening{background:url('atmosphere.webp') center/cover;color:#1a1a1a}
+body.project-page #main .project-opening .project-wrap{padding:36px 0 55px}
+body.project-page #main .project-opening-grid{grid-template-columns:1fr 1.4fr;gap:6%}
+body.project-page #main .project-opening-grid .eyebrow{font-size:12px;letter-spacing:.22em;color:#494d30!important;margin:0 0 22px}
+body.project-page #main .project-opening-grid .eyebrow span{margin-left:0}
+body.project-page #main .project-opening h1{font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1.15;margin:0 0 20px}
+body.project-page #main .project-opening h3{font-weight:400;font-size:clamp(19px,2vw,27px)}
+body.project-page #main .project-opening-grid>img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#1a1a1a}
+body.project-page #main .project-description{background:#f2eadf;color:#1a1a1a}
+body.project-page #main .project-description .project-wrap{grid-template-columns:1.3fr 1fr;gap:6%;padding:55px 0}
+body.project-page #main :is(.project-description,.project-photos) h2{font:400 clamp(28px,3vw,42px)/1.2 'Playfair Display',Georgia,serif;letter-spacing:0;margin:0 0 26px}
+body.project-page #main .project-description p{font:400 16px/1.85 Montserrat,Arial,sans-serif;max-width:none}
+body.project-page #main .project-description aside{border:0;background:#e7dacb;padding:30px}
+body.project-page #main .project-description dt{font:500 11px/1.5 Montserrat,Arial,sans-serif;letter-spacing:.12em;margin:0 0 8px;color:#494d30}
+body.project-page #main .project-description dd{font:400 15px/1.65 Montserrat,Arial,sans-serif;margin:0 0 22px}
+body.project-page #main .project-description dd:last-child{margin-bottom:0}
+body.project-page #main .project-video{background:#1a1a1a;color:#f2eadf}
+body.project-page #main .project-video .project-wrap{padding:60px 0;gap:6%;grid-template-columns:1fr 1.6fr}
+body.project-page #main .project-video :is(h2,p,a){color:#f2eadf!important}
+body.project-page #main .project-video .eyebrow{font-size:12px;letter-spacing:.22em;color:#c9b59d!important;margin:0 0 20px}
+body.project-page #main .project-video h2{font-weight:400;font-size:clamp(36px,4vw,56px);margin:0 0 26px}
+body.project-page #main .project-video .button{background:#c9b59d!important;color:#1a1a1a!important;border-color:#c9b59d!important;min-width:0}
+body.project-page #main .project-video .video{width:100%;aspect-ratio:16/9;margin:0}
+body.project-page #main .project-photos{background:#f2eadf}
+body.project-page #main .project-photos .project-wrap{padding:55px 0}
+body.project-page #main .project-photos h2{text-align:center}
+body.project-page #main .project-photo img{height:auto;aspect-ratio:3/4;object-fit:cover}
+body.project-page #main .project-paging{background:#e7dacb;color:#494d30}
+body.project-page #main .project-paging .project-wrap{padding:24px 0}
+body.project-page #main .project-paging a{color:#494d30!important;font-size:13px;padding:20px 12px}
+body.project-page footer{background:#494d30;color:#f2eadf;border:0;padding:32px 6%}
+body.project-page footer :is(p,span,a){color:#f2eadf!important}
+body.project-page footer .footer-social img{filter:brightness(0) invert(92%) sepia(12%) saturate(320%) hue-rotate(340deg) brightness(104%) contrast(90%)}
+@media(max-width:850px){
+body.project-page header{height:auto!important;padding:14px 5%!important;gap:8px!important}
+body.project-page #main .project-wrap{width:calc(100% - 48px)}
+body.project-page #main :is(h1,h2,h3,p,dt,dd){text-align:center!important}
+body.project-page #main .project-opening-grid,body.project-page #main .project-description .project-wrap,body.project-page #main .project-video .project-wrap{display:flex;flex-direction:column;gap:25px;text-align:center}
+body.project-page #main .project-opening-grid>div{padding:0}
+body.project-page #main .project-opening .project-wrap{padding:28px 0 40px}
+body.project-page #main .project-description .project-wrap,body.project-page #main .project-video .project-wrap,body.project-page #main .project-photos .project-wrap{padding:42px 0}
+body.project-page #main .project-description aside{width:100%;margin:0;padding:24px}
+body.project-page #main .project-video .video{width:100%}
+body.project-page footer{text-align:center}
+}
